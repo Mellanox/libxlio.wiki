@@ -6,7 +6,7 @@ Coupling XLIO with NVIDIA ConnectX®-6 Dx, NVIDIA ConnectX®-7, or NVIDIA BlueFi
 The [XLIO architecture](https://github.com/Mellanox/libxlio#architecture) page includes additional information.
 
 ## Download and Install
-Use the [binary download and installation instructions](Downloads) or [build XLIO from source](https://github.com/Mellanox/libxlio#getting-started).
+Use the [binary download and installation instructions](https://github.com/Mellanox/libxlio/wiki/How-to-install-from-a-binary-package%3F) or [build XLIO from source](https://github.com/Mellanox/libxlio#getting-started).
   
 ## Technical Support
 Have a question? Please open a [github issue](https://github.com/Mellanox/libxlio/issues).
