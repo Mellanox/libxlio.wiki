@@ -1,7 +1,7 @@
-### With MLNX OFED
+## With MLNX OFED
 Libxlio is included in the MLNX OFED binary distribution. To install MLNX OFED, visit the [Downloading the Drivers](https://docs.nvidia.com/networking/display/MLNXOFEDv561033/Downloading+the+Drivers) and follow the provided instructions.
 
-### With the package manager
+## With the package manager
 To install libxlio using the default package managers for different Linux distributions, you can follow these steps:
 
 For Debian-based distributions (e.g., Ubuntu):
@@ -19,9 +19,9 @@ For distributions that use DNF (e.g., Fedora):
 ```bash
 sudo dnf install libxlio
 ```
-> :memo: **Note:** The libxlio package availability is dependent on the package manager mirrors configured on your system.
+> :memo: **Note:** The libxlio package availability depends on the package manager mirrors configured on your system.
 
-### With binary package
+## With binary package
 For distributions that use dpkg (e.g., Debian):
 ```bash
 sudo dpkg -i /path/to/libxlio.deb
