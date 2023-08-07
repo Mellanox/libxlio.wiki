@@ -1,3 +1,5 @@
+# Install a binary package
+
 ## With MLNX OFED
 Libxlio is included in the MLNX OFED binary distribution. To install MLNX OFED, visit the [Downloading the Drivers](https://docs.nvidia.com/networking/display/MLNXOFEDv561033/Downloading+the+Drivers) and follow the provided instructions.
 
@@ -35,3 +37,26 @@ sudo rpm -ivh /path/to/libxlio.rpm
 ```
 
 Replace `/path/to/libxlio.rpm` with the actual path to the libxlio RPM package file. The `-ivh` flags are used to install the package with verbose output (`v`), show progress (`h`), and install it or upgrade it if already installed (`i`).
+
+# Build from source
+> :memo: **Note:** For best performance it is recommended to use [DPCP](https://github.com/Mellanox/libdpcp#dpcp).
+
+To build DPCP, use the following or consult the DPCP [README](https://github.com/Mellanox/libdpcp#readme).
+
+```bash
+git clone https://github.com/Mellanox/libdpcp.git
+cd libdpcp
+./autogen.sh
+./configure
+make -j
+make install
+```
+
+To build XLIO, use the following commands or read the [XLIO build instructions](https://github.com/Mellanox/libxlio#building-xlio):
+```bash
+git clone https://github.com/Mellanox/libxlio.git
+./autogen.sh
+./configure --prefix=/where/to/install --with-dpcp=/where/dpcp/installed --enable-utls
+make -j
+make install
+```
