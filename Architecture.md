@@ -4,7 +4,7 @@ The library supports TCP, UDP, IPv4, and IPv6 protocols, as well as unicast and 
 
 In the data path, XLIO performs kernel bypass, allowing data to be sent directly to the network interface within the application context. This eliminates unnecessary copies to and from the kernel space, enhancing performance. When the application exclusively uses network interfaces offloaded by XLIO, the number of actual system calls can be significantly reduced, potentially approaching zero.
 
-However, if the application requires un-offloaded network interfaces, XLIO operates transparently, allowing the Kernel to handle the data transfer transparently. This seamless integration enables applications to leverage the benefits of XLIO's kernel bypass for supported network interfaces while maintaining compatibility with non-offloaded interfaces.
+XLIO maintains seamless compatibility with Kernel by transferring the data to the Kernel network stack for non-offloaded network operations.
 
 ![dd](https://github.com/Mellanox/libxlio/blob/master/docs/arch.png?raw=true)
 
