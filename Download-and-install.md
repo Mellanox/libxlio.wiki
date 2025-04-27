@@ -1,7 +1,7 @@
 # Install a binary package
 
-## With MLNX OFED
-Libxlio is included in the MLNX OFED binary distribution. To install MLNX OFED, visit the [Downloading the Drivers](https://docs.nvidia.com/networking/display/MLNXOFEDv561033/Downloading+the+Drivers) and follow the provided instructions.
+## With DOCA-host
+Libxlio is included in the DOCA-host binary distribution. To install please refer to our installation guide in [XLIO main page](https://docs.nvidia.com/networking/software/accelerator-software/index.html#xlio) and follow the provided instructions.
 
 ## With the package manager
 To install libxlio using the default package managers for different Linux distributions, you can follow these steps:
